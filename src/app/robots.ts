@@ -1,7 +1,7 @@
 ﻿import type { MetadataRoute } from "next";
-import { siteConfig } from "@/data/tools";
 
 export default function robots(): MetadataRoute.Robots {
+  const base = (process.env.NEXT_PUBLIC_SITE_URL || "https://tokentrix.vercel.app").replace(/\/$/, "");
   return {
     rules: [
       {
@@ -9,7 +9,7 @@ export default function robots(): MetadataRoute.Robots {
         allow: "/",
       },
     ],
-    sitemap: `${siteConfig.url}/sitemap.xml`,
-    host: siteConfig.url,
+    sitemap: `${base}/sitemap.xml`,
+    host: base,
   };
 }

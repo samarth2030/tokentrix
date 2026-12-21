@@ -338,7 +338,7 @@ export function getRelatedTools(slug: string, count = 3): ToolDef[] {
 export const siteConfig = {
   name: "Tokentrix",
   description: "Client-side AI and developer utilities. Count tokens, compare model costs, and use JSON, regex, cron, and SEO tools in your browser.",
-  url: "https://tokentrix.dev",
+  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://tokentrix.vercel.app").replace(/\/$/, ""),
   contactEmail: "tokenbench.contact@gmail.com",
 };
 
