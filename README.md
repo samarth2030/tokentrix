@@ -1,36 +1,58 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Tokentrix
 
-## Getting Started
+Free, local-first hub of 25 browser-based AI & developer utilities — everything runs in your browser with zero server upload and no login required.
 
-First, run the development server:
+**Live demo:** https://tokentrix.vercel.app
+
+## Key tool categories
+
+### AI & LLM
+- Gemini API Cost Calculator
+- OpenAI Token Counter
+- Claude Context Window Calculator
+- AI Prompt Template Builder
+- System Prompt Token Checker
+
+### JSON & Data
+- JSON to TypeScript
+- JSON to Zod Schema
+- JSON Formatter & Validator
+- JSON to CSV Converter
+- CSV to JSON Converter
+- YAML to JSON Converter
+- .env Validator
+
+### Web Dev & Code
+- Regex Tester
+- Cron Expression Generator
+- Diff Checker
+- Base64 Encoder / Decoder
+- URL Encoder / Decoder
+- JWT Decoder
+
+### SEO & Frontend
+- Meta Tag Previewer
+- Robots.txt Generator
+- Sitemap XML Generator
+- Markdown to HTML Converter
+- HTML to Markdown Converter
+- PX to REM Converter
+
+## Core highlights
+
+- **100% client-side privacy** — inputs are processed locally in your browser.
+- **Fast & responsive** — lightweight UI that works across desktop and mobile.
+- **Modern stack** — built with Next.js, TypeScript, and Tailwind CSS.
+
+## Quick local setup
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then open http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Contact
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+For feedback, bug reports, or tool suggestions: [tokenbench.contact@gmail.com](mailto:tokenbench.contact@gmail.com)
